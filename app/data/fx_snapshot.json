@@ -1,5 +1,5 @@
 {
-  "retrieved_date": "2026-12-23",
+  "retrieved_date": "2026-12-24",
   "base": "USD",
   "source": "European Central Bank euro foreign exchange reference rates, retrieved via api.frankfurter.dev (an ECB-sourced mirror)",
   "source_urls": [
@@ -7,13 +7,13 @@
     "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=USD,GBP,AUD,INR,PHP"
   ],
   "verified": true,
-  "notes": "ECB publishes on TARGET working days only, so on weekends and TARGET holidays the last published rate stands. This snapshot is dated 2026-12-23 (Wednesday) and was read on 2026-12-24 (Thursday). The UI must show this date rather than implying a live rate, and the engine raises a warning once the age passes four calendar days.",
+  "notes": "ECB publishes on TARGET working days only, so on weekends and TARGET holidays the last published rate stands. This snapshot is dated 2026-12-24 (Thursday) and was read on 2026-12-25 (Friday). The UI must show this date rather than implying a live rate, and the engine raises a warning once the age passes four calendar days.",
   "rates_to_usd": {
     "USD": "1.000000",
-    "EUR": "1.067800",
-    "GBP": "1.276204",
-    "AUD": "0.649632",
-    "INR": "0.010770",
-    "PHP": "0.015568"
+    "EUR": "1.069500",
+    "GBP": "1.277503",
+    "AUD": "0.651657",
+    "INR": "0.010765",
+    "PHP": "0.015599"
   }
 }
